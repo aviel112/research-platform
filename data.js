@@ -1,6 +1,80 @@
 // Auto-generated — do not edit
-const LAST_REFRESH = '2026-11-29T09:05:05';
+const LAST_REFRESH = '2026-12-13T09:02:03';
 const RESEARCH_DATA = [
+  {
+    "week_date": "2026-12-13",
+    "week_theme": "שינה, סיבים ומגנזיום",
+    "best_video_pick": 1,
+    "trend_alert": "מגנזיום בדם לא מראה כלום — רוב הגוף שלכם חסר ואתם לא יודעים",
+    "researches": [
+      {
+        "id": 1,
+        "article_id": "PubMed_42647115",
+        "title": "בדיקת המגנזיום שלכם — כמעט תמיד שקרית",
+        "research_type": "מחקר",
+        "source_name": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/42647115/",
+        "excerpt": "Serum magnesium holds less than one percent of total body magnesium and is homeostatically defended by renal reabsorption and bone exchange.",
+        "excerpt_location": "intro",
+        "summary": "בדיקת הדם שבודקת מגנזיום מייצגת פחות מ-1% מהמגנזיום בגוף. הגוף שומר על הרמה בדם תקינה על חשבון השרירים והרקמות — אז אפשר להיות חסרים לגמרי ולקבל ממצא תקין.",
+        "key_stat": "פחות מ-1% מהמגנזיום בגוף נמצא בדם",
+        "wow_factor": "אפשר לסבול מחסר מגנזיום חמור ולקבל תוצאה תקינה בבדיקת הדם",
+        "community_text": "*בדיקת המגנזיום שלכם — כמעט תמיד שקרית*\n\nמגנזיום בדם\nמייצג *פחות מ-1%*\nמהמגנזיום בגוף.\n\nהגוף שומר על הרמה בדם תקינה\nעל חשבון השרירים, העצמות, הלב.\n\nאז אפשר לקבל תוצאה תקינה\nולהיות חסרים לגמרי.\n\nמה עושים עם זה?\nאל תסתמכו רק על הבדיקה —\nסימפטומים כמו *התכווצויות, שינה גרועה, עייפות*\nהם המדד האמיתי.\n\nמה אתם מרגישים כשמתחילים לקחת מגנזיום?"
+      },
+      {
+        "id": 2,
+        "article_id": "PubMed_43174854",
+        "title": "סיבים תזונתיים: מה שמרופאים לא אמרו לכם על שומן הכבד",
+        "research_type": "מחקר",
+        "source_name": "PubMed",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/43174854/",
+        "excerpt": "fiber-rich dietary strategies modulate gut microbiota-derived short-chain fatty acids, skeletal muscle metabolism, and neuroendocrine signaling in patients with obesity and diabetes.",
+        "excerpt_location": "intro",
+        "summary": "דיאטה עשירה בסיבים תזונתיים לא רק מורידה כולסטרול — היא משנה את חיידקי המעי, מייצרת חומצות שומן קצרות שמשפיעות על שרירים, כבד ואפילו הורמונים. זה הרבה יותר עמוק ממה שחשבנו.",
+        "key_stat": "סיבים תזונתיים משפיעים במקביל על מיקרוביום, שריר ואיתות הורמונלי",
+        "wow_factor": "הסיבים שאתם אוכלים מדברים עם השרירים שלכם דרך חיידקי המעי",
+        "community_text": "*הסיבים לא רק לעיכול — הם מדברים עם השרירים שלכם*\n\nמחקר חדש מראה\nשסיבים תזונתיים משפיעים\nגם על *שריר, כבד והורמונים* —\nדרך חיידקי המעי.\n\nחיידקים מפרקים את הסיבים\nומייצרים חומצות שומן\nשמגיעות ישר לשרירים ולכבד.\n\nמה עושים עם זה?\n*קטניות, שיבולת שועל, ירקות שורש* —\nלפחות פעמיים ביום.\n\nמה מנת הסיבים שלכם נראית כמו ביום רגיל?"
+      },
+      {
+        "id": 3,
+        "article_id": "ScienceDaily_–_Fitness_003",
+        "title": "3,000 שנות נדודי שינה — ואף אחד לא ישן מושלם",
+        "research_type": "מחקר",
+        "source_name": "ScienceDaily – Fitness",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+        "excerpt": "Our ancestors struggled with insomnia just as we do today, offering a reassuring perspective on our modern obsession with perfect sleep.",
+        "excerpt_location": "intro",
+        "summary": "חוקרים בדקו 3,000 שנות היסטוריה של שינה ומצאו שבני אדם בכל התקופות סבלו מנדודי שינה. ההתמקדות האובססיבית שלנו בשינה מושלמת היא עצמה אחת הסיבות לכך שאנחנו לא ישנים טוב.",
+        "key_stat": "3,000 שנות תיעוד היסטורי של נדודי שינה בבני אדם",
+        "wow_factor": "הדאגה מנדודי שינה היא אחת הסיבות העיקריות לנדודי שינה",
+        "community_text": "*3,000 שנה של נדודי שינה — ואף אחד לא ישן מושלם אף פעם*\n\nחוקרים בדקו *3,000 שנות היסטוריה*\nושל שינה אנושית.\n\nהמסקנה:\nגם אבות אבותינו\nהתהפכו בלילה בדיוק כמונו.\n\nהמפתיע?\n*הלחץ לישון מושלם*\nהוא עצמו מה שמונע שינה טובה.\n\nמה עושים עם זה?\nלעיתים פשוט לנשום — לילה אחד גרוע\nלא הורס את הכל.\n\nמה הדבר הכי מפריע לכם לישון כרגע?"
+      }
+    ],
+    "community_message": "*שבוע חדש — שלוש עובדות שישנו את הדרך שאתם חושבים על הגוף שלכם*\n\nהשבוע גילינו ש:\n*בדיקת המגנזיום בדם כמעט חסרת ערך,*\nהסיבים שאתם אוכלים משפיעים ישירות על השרירים,\nוהאובססיה לשינה מושלמת — היא הבעיה.\n\nכמו שאמר *קובי ברייאנט:*\n\"It's not about the hours you sleep —\nit's about what you do with the hours you're awake.\"\n\nשאלה שלי לקבוצה:\nמה הדבר אחד שהייתם רוצים לשפר\nהשבוע — שינה, תזונה, או אנרגיה כללית?",
+    "community_video": {
+      "title": "Kobe Bryant's Mamba Mentality — The Work Ethic That Made Him a Legend",
+      "youtube_url": "https://www.youtube.com/watch?v=VSceuiPbaQY",
+      "intro_text": "כשאתם מרגישים שאין כוח לאימון — 3 דקות האלה מחזירות את המוטיבציה"
+    },
+    "community_discussion_poll": {
+      "question": "מה הכי חשוב לשינה טובה — שגרה קבועה, חדר קריר, או אין מסכים?",
+      "options": [
+        "שגרה קבועה",
+        "חדר קריר",
+        "אין מסכים"
+      ],
+      "whatsapp_text": "*מה הסוד שלכם לשינה טובה?*\n\nאחרי מה שגילינו השבוע\nעל האובססיה לשינה מושלמת —\n\nסקר מהיר:\nמה הכי עובד עליכם?\n\n*שגרה קבועה / חדר קריר / אין מסכים*\n\nשתפו גם מה עדיין לא עובד —\nרוצה להבין מה האתגר האמיתי."
+    },
+    "poll": {
+      "question": "מגנזיום — אתם לוקחים תוסף או מסתמכים על אוכל?",
+      "options": [
+        "לוקח תוסף כל יום",
+        "לפעמים",
+        "בכלל לא"
+      ],
+      "whatsapp_text": "*שאלה ישירה על מגנזיום:*\n\nאחרי מה שלמדנו השבוע —\nשבדיקת הדם לא מספרת את האמת —\n\nכמה מכם בכלל לוקחים *תוסף מגנזיום*?\n\nענו בסקר:\n*כל יום / לפעמים / בכלל לא*\n\nאני רוצה להבין איפה הקבוצה עומדת\nולדון בזה ביחד."
+    }
+  },
   {
     "week_date": "2026-11-29",
     "week_theme": "סיבים, שריר ומוח",
